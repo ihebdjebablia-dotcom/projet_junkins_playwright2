@@ -2,7 +2,7 @@ pipeline {
     agent {
         docker {
             image 'playwright/chrome:playwright-1.55.0'
-            arg'-u root --entrypoint='
+            args'-u root --entrypoint='
         }
     }
 
