@@ -7,11 +7,7 @@ pipeline {
     }
 
     stages {
-        stage('verifier dependeance'){
-            steps{
-                sh "playwright --version"
-            }
-        }
+        
 
         stage('installer les dependances'){
             steps{
@@ -21,7 +17,7 @@ pipeline {
 
         stage('lancer le test'){
             steps{
-                echo "npx playwright test"
+                sh "npx playwright test"
             }
         }
     }
